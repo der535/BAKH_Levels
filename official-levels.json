@@ -3,22 +3,22 @@
         {
             "name": "vaporrrr",
             "id": "a6a5be4b-bd92-4cb0-8c2d-5423701dc2a9",
-            "version": 8,
-            "gameVersion": "",
+            "version": 9,
+            "gameVersion": "0.023",
             "fileName": "a6a5be4b-bd92-4cb0-8c2d-5423701dc2a9.zip"
         },
         {
             "name": "Death By Glamour",
             "id": "ccce1784-dc17-4b50-be04-6dd07ac1dd31",
-            "version": 35,
-            "gameVersion": "0.022",
+            "version": 36,
+            "gameVersion": "0.023",
             "fileName": "ccce1784-dc17-4b50-be04-6dd07ac1dd31.zip"
         },
         {
             "name": "the Flutter-Cutter",
             "id": "fb020f7d-3fd5-4771-b920-fde75f0fe255",
-            "version": 5,
-            "gameVersion": "",
+            "version": 7,
+            "gameVersion": "0.023",
             "fileName": "fb020f7d-3fd5-4771-b920-fde75f0fe255.zip"
         }
     ]
